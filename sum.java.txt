@@ -1,5 +1,6 @@
 public class SumTwoNumbers {
     public static void main(String[] args) {
+int sa=10,b=20,c;
 
 
 
